@@ -57,3 +57,13 @@ idc.set_color(idc.here(), idc.CIC_FUNC, 0x90EE90)
 import idc
 
 idc.set_color(idc.here(), idc.CIC_FUNC, 0xFFFFFFFF)
+
+==================================================================================
+
+<img width="377" height="1136" alt="{7C9EC77F-4790-4B8C-AC44-49AA393DCB87}" src="https://github.com/user-attachments/assets/8f8e6da3-b8fd-47c5-8f4d-a0f9747ebdc9" />
+
+<img width="344" height="1169" alt="{9889E8D2-AFF3-44F3-A882-4B34D6E8FE7B}" src="https://github.com/user-attachments/assets/969912b7-aea6-489c-b59e-f9f3645170f5" />
+
+<img width="535" height="379" alt="{E118B01B-D85F-41E6-83BB-B3CC02FC3E04}" src="https://github.com/user-attachments/assets/8580c5f2-bdfc-4874-8da5-d3a5fad918a0" />
+
+
