@@ -43,3 +43,17 @@ shift f1 можно менять типы
 <img width="800" height="932" alt="{CB804AE2-AA37-4E35-B2DB-C20A980D3BF5}" src="https://github.com/user-attachments/assets/b5337d6b-fe07-441f-8ef8-f906dd72e92b" />
 
 ===========================================================================
+
+смена цвета функции
+
+import idc
+
+idc.set_color(idc.here(), idc.CIC_FUNC, 0x90EE90)
+
+<img width="504" height="76" alt="{CC2B0269-B4E7-48B3-9718-8799DF569829}" src="https://github.com/user-attachments/assets/354edb8a-9e2f-42ca-ad26-bc4a1772a471" />
+
+убрать цвет функции
+
+import idc
+
+idc.set_color(idc.here(), idc.CIC_FUNC, 0xFFFFFFFF)
