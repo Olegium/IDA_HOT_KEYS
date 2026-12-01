@@ -96,3 +96,7 @@ f2 брейкпоинт
 
 <img width="422" height="193" alt="{72663B83-50B8-4E2F-B558-B53204361182}" src="https://github.com/user-attachments/assets/eed862a1-181e-4552-8c6b-ce8644c2daa1" />
 
+можно в debbuger открыть граф(жми пробел) и ставить breakpoint и смотреть по каким веткам идет программа
+
+<img width="766" height="287" alt="image" src="https://github.com/user-attachments/assets/f9fdfa43-7b5a-4c86-afbf-094ca0000ce7" />
+
