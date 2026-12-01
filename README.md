@@ -100,6 +100,7 @@ f2 брейкпоинт
 
 <img width="766" height="287" alt="image" src="https://github.com/user-attachments/assets/f9fdfa43-7b5a-4c86-afbf-094ca0000ce7" />
 
-наводимся на флаг пкм INCREMENT VALUE и меняем значение у нужного флага для  
+наводимся на флаг пкм INCREMENT VALUE и меняем значение у нужного флага для перехода в нужную секцию(ща в зеленую)
 
-<img width="5120" height="1440" alt="image" src="https://github.com/user-attachments/assets/c3829d6f-aaa3-4fbd-8434-d670cd7c5511" />
+<img width="748" height="456" alt="image" src="https://github.com/user-attachments/assets/76cb825d-6dbe-42e2-baf1-6e76c564d794" />
+
