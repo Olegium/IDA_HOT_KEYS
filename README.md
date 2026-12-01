@@ -66,4 +66,16 @@ idc.set_color(idc.here(), idc.CIC_FUNC, 0xFFFFFFFF)
 
 <img width="535" height="379" alt="{E118B01B-D85F-41E6-83BB-B3CC02FC3E04}" src="https://github.com/user-attachments/assets/8580c5f2-bdfc-4874-8da5-d3a5fad918a0" />
 
+=====================================================================================
+
+показывает n байт команд(3 щас)
+
+<img width="885" height="450" alt="image" src="https://github.com/user-attachments/assets/1cce186c-58eb-4c4f-b1ac-e13159c32c93" />
+
+<img width="575" height="373" alt="{05DC68E7-8C20-49DB-9F9C-FAEA0388B5EB}" src="https://github.com/user-attachments/assets/4f577258-c4a3-47d3-8b25-da61e5a02b1e" />
+
+сохранение в бд изменений
+
+<img width="896" height="400" alt="image" src="https://github.com/user-attachments/assets/2c1f61df-7df6-4001-bbdb-05b4045cec3b" />
+
 
