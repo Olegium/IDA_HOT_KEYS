@@ -92,4 +92,7 @@ idc.set_color(idc.here(), idc.CIC_FUNC, 0xFFFFFFFF)
 
 <img width="587" height="299" alt="image" src="https://github.com/user-attachments/assets/b998ded4-6464-4dc0-b4d2-bb584c9b2713" />
 
+f2 брейкпоинт
+
+<img width="422" height="193" alt="{72663B83-50B8-4E2F-B558-B53204361182}" src="https://github.com/user-attachments/assets/eed862a1-181e-4552-8c6b-ce8644c2daa1" />
 
