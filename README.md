@@ -78,4 +78,6 @@ idc.set_color(idc.here(), idc.CIC_FUNC, 0xFFFFFFFF)
 
 <img width="896" height="400" alt="image" src="https://github.com/user-attachments/assets/2c1f61df-7df6-4001-bbdb-05b4045cec3b" />
 
+удобно убрать code и поставить адресс
 
+<img width="834" height="485" alt="image" src="https://github.com/user-attachments/assets/c0865531-c55d-46cd-9705-a1033df71ba7" />
