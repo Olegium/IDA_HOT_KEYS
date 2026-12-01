@@ -81,3 +81,15 @@ idc.set_color(idc.here(), idc.CIC_FUNC, 0xFFFFFFFF)
 удобно убрать code и поставить адресс
 
 <img width="834" height="485" alt="image" src="https://github.com/user-attachments/assets/c0865531-c55d-46cd-9705-a1033df71ba7" />
+
+менеджер управления скринами
+
+<img width="766" height="231" alt="{97FD9945-8164-4A68-A471-28008E996E9D}" src="https://github.com/user-attachments/assets/58704b05-16f3-4e9b-9f33-f4627116f77f" />
+
+<img width="906" height="578" alt="{F588C56A-CA3B-4926-AF7C-E3C3D885E36A}" src="https://github.com/user-attachments/assets/442308c4-c227-4e98-ada6-2edce8ef81c5" />
+
+закладки alt+m ставим ctrl+m смотрим
+
+<img width="587" height="299" alt="image" src="https://github.com/user-attachments/assets/b998ded4-6464-4dc0-b4d2-bb584c9b2713" />
+
+
