@@ -104,6 +104,11 @@ f2 брейкпоинт
 
 <img width="748" height="456" alt="image" src="https://github.com/user-attachments/assets/76cb825d-6dbe-42e2-baf1-6e76c564d794" />
 
+если окно выпало наводим на серую вкладку и переносим куда надо
+
+<img width="298" height="116" alt="image" src="https://github.com/user-attachments/assets/0a118ca8-f625-4056-a1e5-eb5ceca6a1e5" />
+
+
 пкм group nodes и можно вот удобно собрать так
 
 <img width="659" height="251" alt="image" src="https://github.com/user-attachments/assets/9806eb96-ee05-4882-909e-1e595732f5ce" />
