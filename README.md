@@ -108,6 +108,11 @@ f2 брейкпоинт
 
 <img width="298" height="116" alt="image" src="https://github.com/user-attachments/assets/0a118ca8-f625-4056-a1e5-eb5ceca6a1e5" />
 
+можно очень удобно сделать чтобы когда мы шли по графу видели по каким строчкам идет программа
+
+<img width="5120" height="1440" alt="image" src="https://github.com/user-attachments/assets/d7fe6362-86ee-4e1b-b1b0-32edf472ba10" />
+
+
 
 пкм group nodes и можно вот удобно собрать так
 
