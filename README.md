@@ -118,4 +118,10 @@ f2 брейкпоинт
 
 <img width="659" height="251" alt="image" src="https://github.com/user-attachments/assets/9806eb96-ee05-4882-909e-1e595732f5ce" />
 
+Галочку Create imports segment снимают, потому что мы будем анализировать программу, упакованную UPX.
+
+<img width="754" height="137" alt="{A2FAAF60-AEE2-43AB-89A3-52BCC71DFFE8}" src="https://github.com/user-attachments/assets/d06294f8-b637-4c5a-ae52-7ae8f7abf22a" />
+
+<img width="724" height="688" alt="image" src="https://github.com/user-attachments/assets/9947702a-120c-42b7-9513-a43f3e826295" />
+
 
