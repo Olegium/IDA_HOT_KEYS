@@ -124,6 +124,22 @@ f2 брейкпоинт
 
 <img width="724" height="688" alt="image" src="https://github.com/user-attachments/assets/9947702a-120c-42b7-9513-a43f3e826295" />
 
+DIFF - DIAPHORA
+
+<img width="765" height="757" alt="{C2377A2C-9189-41A6-97A4-D04D877CD92B}" src="https://github.com/user-attachments/assets/603a7544-8695-4c3a-a7c7-73556628341d" />
+
+Открой первый и второй EXE в IDA Pro
+Дождись окончания автоматического анализа.
+Нажми Alt + F7.
+Выбери diaphora.py.
+
+<img width="1484" height="292" alt="image" src="https://github.com/user-attachments/assets/94ff9f9c-8a9a-4638-926b-3509c029264c" />
+
+тут ПКМ и выбираем что сравнивать DISS и тд
+
+<img width="1197" height="81" alt="image" src="https://github.com/user-attachments/assets/8179cf13-14f8-41e8-92b5-b7ce53f332d5" />
+
+
 тут полезные материалы по окну и тд
 
 <img width="483" height="630" alt="{9B31569B-9235-4EA1-8259-3DE6146BA1E3}" src="https://github.com/user-attachments/assets/9a622280-1233-4bea-bc9c-e52979d87e72" />
