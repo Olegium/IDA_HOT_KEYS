@@ -124,4 +124,9 @@ f2 брейкпоинт
 
 <img width="724" height="688" alt="image" src="https://github.com/user-attachments/assets/9947702a-120c-42b7-9513-a43f3e826295" />
 
+тут полезные материалы по окну и тд
+
+<img width="483" height="630" alt="{9B31569B-9235-4EA1-8259-3DE6146BA1E3}" src="https://github.com/user-attachments/assets/9a622280-1233-4bea-bc9c-e52979d87e72" />
+
+
 
