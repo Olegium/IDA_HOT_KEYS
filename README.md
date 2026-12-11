@@ -144,5 +144,10 @@ DIFF - DIAPHORA
 
 <img width="483" height="630" alt="{9B31569B-9235-4EA1-8259-3DE6146BA1E3}" src="https://github.com/user-attachments/assets/9a622280-1233-4bea-bc9c-e52979d87e72" />
 
-
+Как найти VTable в IDA Pro
+1. Останови отладку, если она запущена.
+2. Нажми Shift + F4 — откроется окно Names.
+3. Нажми Ctrl + F.
+4. Введи vftable или AdminSecret.
+5. Найди таблицу и дважды нажми на неё.
 
