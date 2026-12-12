@@ -142,7 +142,16 @@ DIFF - DIAPHORA
 
 тут полезные материалы по окну и тд
 
+<img width="1042" height="105" alt="image" src="https://github.com/user-attachments/assets/96689527-24a8-45e1-b772-79dd88e5af87" />
+
+мы тут поменяли адрес вызываемой функции и заменили проверку пароля навывод информации
+
 <img width="483" height="630" alt="{9B31569B-9235-4EA1-8259-3DE6146BA1E3}" src="https://github.com/user-attachments/assets/9a622280-1233-4bea-bc9c-e52979d87e72" />
+
+<img width="718" height="55" alt="image" src="https://github.com/user-attachments/assets/1437632f-b9f7-4849-9335-c639375ac4cb" />
+
+<img width="1070" height="103" alt="image" src="https://github.com/user-attachments/assets/e5050228-c034-471f-ab30-e3503a4b153a" />
+
 
 Как найти VTable в IDA Pro
 1. Останови отладку, если она запущена.
